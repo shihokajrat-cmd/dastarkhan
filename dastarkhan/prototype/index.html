@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dastarkhan — The Taste of Kazakhstan</title>
+  <meta name="description" content="Digital encyclopedia of traditional Kazakh cuisine: dishes, recipes, culture and holidays.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Dastar<span>khan</span></a>
+    <nav class="main-nav">
+      <a href="index.html" aria-current="page" data-i18n="navCatalog">Dishes</a>
+      <a href="holidays.html" data-i18n="navHolidays">Holidays</a>
+      <a href="meal-planner.html" data-i18n="navPlanner">Meal Planner</a>
+      <a href="shopping-list.html" data-i18n="navShopping">Shopping List</a>
+      <a href="learning.html" data-i18n="navLearning">Learning</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button data-lang="kz">ҚАЗ</button>
+      <button data-lang="ru">РУС</button>
+      <button data-lang="en">ENG</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <h1 data-i18n="appName">Dastarkhan</h1>
+  <p data-i18n="tagline">The Taste of Kazakhstan</p>
+</section>
+
+<main class="container">
+  <div class="toolbar">
+    <div class="search-box">
+      <input id="search" type="search" data-i18n-placeholder="search" placeholder="Search dishes…">
+    </div>
+    <select id="sort" aria-label="Sort">
+      <option value="name" data-i18n="sortName">By name</option>
+      <option value="time" data-i18n="sortTime">By time</option>
+      <option value="diff" data-i18n="sortDiff">By difficulty</option>
+    </select>
+    <button id="favToggle" class="chip" data-i18n="favoritesOnly">Favorites only</button>
+  </div>
+
+  <div class="chip-row" id="chips" style="margin-bottom:24px">
+    <button class="chip active" data-cat="all" data-i18n="all">All</button>
+    <button class="chip" data-cat="meat" data-i18n="meat">Meat dishes</button>
+    <button class="chip" data-cat="bakery" data-i18n="bakery">Bakery &amp; dough</button>
+    <button class="chip" data-cat="dairy" data-i18n="dairy">Dairy</button>
+    <button class="chip" data-cat="soup" data-i18n="soup">Soups</button>
+    <button class="chip" data-cat="dessert" data-i18n="dessert">Desserts</button>
+  </div>
+
+  <div class="grid" id="dishGrid"></div>
+</main>
+
+<div class="modal-backdrop" id="modal">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

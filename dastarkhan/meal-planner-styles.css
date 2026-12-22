@@ -1,0 +1,8 @@
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:24px 0}
+.week{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));padding-bottom:40px}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.day.today{border:2px solid var(--gold)}
+.day h3{font-family:var(--font-serif);color:var(--red)}
+.slot{margin-top:10px}
+.slot select{width:100%}
+.meal{display:flex;justify-content:space-between;gap:8px;font-size:.9rem;padding:4px 0}

@@ -1,0 +1,8 @@
+.narrow{max-width:760px;padding-bottom:60px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;padding:24px 0}
+.bar input{flex:1;min-width:180px;padding:11px 16px;border:1px solid var(--line);border-radius:999px}
+h3{font-family:var(--font-serif);color:var(--red);margin:20px 0 8px}
+.item{display:flex;gap:12px;align-items:center;background:var(--surface);border-bottom:1px solid var(--line);padding:10px 14px}
+.item label{flex:1;display:flex;gap:10px}
+.item.done label{text-decoration:line-through;color:var(--muted)}
+@media print{.site-header,.bar,.item button{display:none}}
